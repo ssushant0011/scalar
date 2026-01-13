@@ -61,7 +61,7 @@
     "@vitest/coverage-v8": "^1.6.0",
     "tailwindcss": "catalog:*",
     "vite": "catalog:*",
-    "vite-plugin-static-copy": "^1.0.2",
+    "vite-plugin-static-copy": "^2.3.2",
     "vitest": "catalog:*"
   }
 }
